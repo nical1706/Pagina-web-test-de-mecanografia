@@ -10,13 +10,18 @@
 </head>
 
 <body>
+  <!--¿No se suponía que no se podía usar <p>?-->
   <p> EJERCICIO MECANOGRAFÍA</p>
+  <input type="number" id="nPalabras" autocomplete="off" placeholder="Inserte nº de palabras a realizar"/>
+  <input type="number" id="nTiempo" autocomplete="off" placeholder="Inserte tiempo límite (s)"/>
   <button id="btnComienzo">Comenzar Test</button>
-  <p> Tiempo (sgs): <span id="tiempo">0</span></p>
+  <p> Tiempo (s): <span id="tiempo">0</span></p>
+  <!--Puntuación en función de la longitud de las palabras inglesas-->
+  <p> Puntos (s): <span id="puntos">0</span></p>
   <p> Palabras correctas: <span id="palabrasCorrectas">0</span></p>
   <p> Palabra de muestra: <span id="palabraDeMuestra">*******</span></p>
   <input type="text" id="entrada" autocomplete="off" placeholder="Escriba la palabra" />
-  <button id="btnpausa">Pausar Test</button>
+  <button id="btnpausa">Reanudar Test</button>
   <button id="btnReinicio">Reiniciar Test</button>
 </body>
 
