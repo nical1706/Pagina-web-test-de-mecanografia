@@ -24,7 +24,7 @@ const arrayPalabras = [
 const arrayCheck = [
     "hola", "adiós", "casa", "perro", "gato", "ratón", "elefante", "jirafa", "computadora", "teclado",
     "programación", "javascript", "python", "java", "html", "css", "desarrollo", "software", "hardware", "internet",
-    "redes", "seguridad", "algoritmo", "función", "variable", "constante", "objeto", "clase", "metodo", "herencia", 
+    "redes", "seguridad", "algoritmo", "función", "variable", "constante", "objeto", "clase", "método", "herencia", 
     "polimorfismo", "encapsulamiento", "abstracción", "interfaz", "implementación", "compilador", "intérprete"
 ];
 
